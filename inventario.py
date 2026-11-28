@@ -1,17 +1,16 @@
-productos = ["sandia","aguacate","papaya","melon","pera"]
-codigo= [11111,22222,33333,44444,55555]
-minimo = [9,14,5,10,9]
-stock = []
+productos2=[[11111,"sandia",0,9],[22222,"aguacate",0,14],[33333,"papaya",0,5],[44444,"melon",0,10],[55555,"pera",0,9]];
 
-for i in range(len(productos)):
-    stock.append(int(input(productos[i] + ": ")))
+def mostrar_inventario():
 
+    for i in range(len(productos2)):
+        productos2[i][2] = int(input(productos2[i][1] + ": "))
 
-for i in range(len(productos)):
-    if stock[i] < minimo[i]:
-        print("Codigo:",codigo[i],"Producto:",productos[i],"toca pedir:", minimo[i]-stock[i],"")
-    else:
-        print("Codigo:",codigo[i],"Producto:",productos[i] + ": Stock completo (No requiere pedido)")
+    for i in range(len(productos2)):
+        if productos2[i][2] < productos2[i][3]:
+            print("Codigo:",productos2[i][0],"Producto:",productos2[i][1],"toca pedir:", productos2[i][3]-productos2[i][2],"")
+        else:
+            print("Codigo:",productos2[i][0],"Producto:",productos2[i][1] + ": Stock completo (No requiere pedido)")
 
+mostrar_inventario()
 
 
