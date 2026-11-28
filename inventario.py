@@ -8,9 +8,9 @@ def mostrar_inventario():
     for i in range(len(productos2)):
         if productos2[i][2] < productos2[i][3]:
             pro = productos2[i][3]-productos2[i][2]
-            print("Codigo:",productos2[i][0],"Producto:",productos2[i][1],"toca pedir:", pro,"")
+            return "Codigo:",productos2[i][0],"Producto:",productos2[i][1],"toca pedir:", pro
         else:
-            print("Codigo:",productos2[i][0],"Producto:",productos2[i][1] + ": Stock completo (No requiere pedido)")
+            return "Codigo:",productos2[i][0],"Producto:",productos2[i][1] + ": Stock completo (No requiere pedido)"
 
 mostrar_inventario()
 
